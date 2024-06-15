@@ -11,7 +11,7 @@ Log in to GitHub with the GitHub user you want to use during the Global DevOps E
 >Verify you are logged-in otherwise the next steps will fail and the voucher get's voided!
 
 ## :triangular_flag_on_post: Step 2
-- Browse to https://github.com/redeem/cfp-gdex24-b
+- Browse to ...
 - At the page, fill in your adress. It will not ask for a Credit Card.
 
 ![Redeem coupon page](./Images/redeem.png)
